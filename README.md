@@ -6,9 +6,10 @@ computing: https://github.com/mschwendt/audacious-plugins-fc
 File content detection for files typically ending with these
 file name extensions:
 
-     .tfmx, .tfx, .tfm, .mdat
-     .fc, .fc13, .fc14, .fc3, .fc4, .smod
-     .hip, .hipc, .hip7, .sog, .soc, .mcmd
+    .tfx, .tfm, .mdat, .tfmx
+    .hip, .hipc, .hip7, .mcmd
+    .fc, .fc3, .fc4, .fc13, .fc14, .smod
+    .sog, .soc, .s7g
 
 If you run this plugin in Audacious with files using their original names
 from Amiga, such as a pair "mdat.theme" and "smpl.theme", consider renaming
