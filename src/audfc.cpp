@@ -56,7 +56,7 @@ const char AudFC::about[] =
     ".tfmx, .tfx, .tfm, .mdat\n"
     ".fc, .fc13, .fc14, .fc3, .fc4, .smod\n"
     ".hip, .hipc, .hip7, .mcmd\n"
-    ".sog, .soc\n"
+    ".sog, .soc, .s7g\n"
     "\n"
     "Plugin version: " VERSION "\n"
     "Created by Michael Schwendt\n";
@@ -65,7 +65,7 @@ const char *const AudFC::exts[] = {
     "tfmx", "tfx", "tfm", "mdat",
     "fc", "fc13", "fc14", "fc3", "fc4", "smod",
     "hip", "hipc", "hip7", "mcmd",
-    "sog", "soc",
+    "sog", "soc", "s7g",
     nullptr
 };
 
